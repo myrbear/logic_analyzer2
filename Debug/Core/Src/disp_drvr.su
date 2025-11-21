@@ -1,0 +1,2 @@
+../Core/Src/disp_drvr.c:90:6:display	64	static
+../Core/Src/disp_drvr.c:178:6:print	24	static
