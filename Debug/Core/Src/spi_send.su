@@ -1,0 +1,7 @@
+../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_tim.h:1487:22:LL_TIM_EnableCounter	16	static
+../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_tim.h:4457:22:LL_TIM_EnableIT_UPDATE	16	static
+../Core/Src/spi_send.c:20:6:config_spi	8	static,ignoring_inline_asm
+../Core/Src/spi_send.c:30:6:delay	16	static
+../Core/Src/spi_send.c:42:6:send_ctr	4	static
+../Core/Src/spi_send.c:45:6:send	24	static
+../Core/Src/spi_send.c:104:6:run	8	static
